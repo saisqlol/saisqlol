@@ -6,19 +6,22 @@ Aqui você encontra os meus projetos voltados para Ciência de Dados, Engenharia
 
 ## 🚀 Projetos em Destaque
 
-### 🛍️ Vendas e Planejamento (Machine Learning)
+### Vendas e Planejamento (Machine Learning)
 **Última atualização: 19/01/2025**
 Modelo de VMD (Venda Média Diária) desenvolvido para apoio à tomada de decisão no planejamento estratégico e abastecimento corporativo.
 🔗 [Acesse o projeto aqui](https://github.com/saisqlol/Forecast-vendas-e-elasticidade/tree/master/VMD)
 
-### 📈 Economia (TCC)
+### Economia (TCC)
 Projeto de conclusão de curso focado na **Elasticidade-Preço da Demanda**.
 🔗 [Acesse o repositório aqui](https://github.com/saisqlol/Modelo-de-elasticidade)
 
-### Logistica (Beep)
-* Modelo de previsão de demanda para alocação de recursos de forma mais eficiente. 
-* Modelo para cálculo de oportunidades e aproveitamento de recursos.
-* Modelo de classificação para estimar probabilidade de cancelamento dos clientes.
+### Previsão de acessos e eficiência de recursos
+Modelo de previsão de demanda para alocação de recursos de forma mais eficiente. 
+🔗 [Acesse o repositório aqui](https://github.com/saisqlol/Previsor_Demanda_Beep)
+
+### Probabilidade de perda e score de clientes
+Modelo de classificação para estimar probabilidade de cancelamento dos clientes.
+🔗 [Acesse o repositório aqui](https://github.com/saisqlol/Previsor_Perda_Pedidos_e_Score_Clientes)
 
 ---
 
@@ -26,7 +29,7 @@ Projeto de conclusão de curso focado na **Elasticidade-Preço da Demanda**.
 
 ### ☁️ Infraestrutura e Cloud
 * **Gerenciamento de Máquinas Virtuais:** Windows Server, Ubuntu, Serviços no Google Cloud Run.
-* **Containerização e Orquestração:** Desenvolvimento de pipelines utilizando Docker, K3s, Apache Airflow e Jobs do Cloud Run.
+* **Containerização e Orquestração:** Desenvolvimento de pipelines utilizando Docker, K3s, Apache Airflow e Jobs do Cloud Run, PostgreSQL.
 * **Cloud Computing:** Experiência sólida com **Google Cloud Platform (GCP)**.
 
 ### 🛢️ Engenharia de Dados e Big Data
