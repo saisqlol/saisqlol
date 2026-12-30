@@ -7,7 +7,6 @@ Aqui você encontra os meus projetos voltados para Ciência de Dados, Engenharia
 ## 🚀 Projetos em Destaque
 
 ### Vendas e Planejamento (Machine Learning)
-**Última atualização: 19/01/2025**
 Modelo de VMD (Venda Média Diária) desenvolvido para apoio à tomada de decisão no planejamento estratégico e abastecimento corporativo.
 🔗 [Acesse o projeto aqui](https://github.com/saisqlol/Forecast-vendas-e-elasticidade/tree/master/VMD)
 
